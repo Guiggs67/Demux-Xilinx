@@ -1,0 +1,10 @@
+Command line:
+   demuxtb_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  50774
+
+Fri Sep 19 23:37:46 2025
+
+
+ Elaboration Time: 0.02 sec

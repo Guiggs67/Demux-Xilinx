@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "/home/ise/demux/demuxtb_isim_beh.exe" -prj "/home/ise/demux/demuxtb_beh.prj" "work.demuxtb" 
